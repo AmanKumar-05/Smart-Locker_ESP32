@@ -12,6 +12,22 @@ An intelligent, secure, and context-aware parcel delivery locker built on the ES
 
 ---
 
+## ⚙️ Configuration & Credentials Setup
+
+Before uploading or compiling the code, you **must** update the placeholder credentials in the sketch to match your local setup. Look for these variables near the top of `Smart-Locker-ESP32.ino`:
+
+```cpp
+// Change these to your local WiFi credentials
+const char* ssid = "YOUR_WIFI_SSID";
+const char* password = "YOUR_WIFI_PASSWORD";
+
+// Replace with your actual Telegram Bot Token and Chat ID
+#define BOTtoken "YOUR_TELEGRAM_BOT_TOKEN"
+#define CHAT_ID "YOUR_TELEGRAM_CHAT_ID"
+```
+
+---
+
 ## 🛠️ Hardware Wiring Mapping
 
 | Component | Component Pin | ESP32 GPIO Pin | Description / Notes |
