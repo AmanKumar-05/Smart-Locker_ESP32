@@ -71,8 +71,8 @@ unsigned long servoCloseTime = 0;
 // WiFi & Telegram
 const char* ssid = "iPhone_15_Plus";
 const char* password = "your_wifi_password_here";
-#define BOTtoken "*************"
-#define CHAT_ID "******"
+#define BOTtoken "YOUR_TELEGRAM_BOT_TOKEN"
+#define CHAT_ID "YOUR_TELEGRAM_CHAT_ID"
 
 WiFiClientSecure client;
 UniversalTelegramBot bot(BOTtoken, client);
